@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stargles.github.io/large-print-puzzles/sitemap.xml
