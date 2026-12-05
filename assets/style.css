@@ -112,6 +112,10 @@ main { padding-bottom: 3rem; }
 .promo { background: var(--promo); border: 3px solid var(--promo-border); border-radius: 12px; padding: 1.2rem 1.4rem; margin: 2rem 0; display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.2rem; align-items: center; }
 .promo h2 { margin-top: 0; font-size: 1.3rem; }
 .promo img { border: 2px solid var(--panel-border); background: #fff; }
+.book-detail { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.5rem; align-items: start; margin: 2rem 0; padding-top: 1.25rem; border-top: 2px solid var(--panel-border); }
+.book-detail h2 { margin-top: 0; }
+.book-promo { border: 2px solid var(--panel-border); border-radius: 8px; margin: 1.25rem 0; padding: 0.65rem 1rem; }
+.book-promo p { margin: 0; }
 .price { font-weight: 700; font-size: 1.3rem; }
 
 .pack-top { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem; align-items: start; }
@@ -130,9 +134,11 @@ main { padding-bottom: 3rem; }
   .printable-top, .pack-top { grid-template-columns: 1fr; }
   .promo { grid-template-columns: 1fr; }
   .promo img { max-width: 10rem; }
+  .book-detail { grid-template-columns: 1fr; }
+  .book-detail img { width: min(100%, 14rem); }
   .btn { display: block; width: 100%; }
 }
 @media print {
-  .site-header, .site-nav, .site-footer, .breadcrumbs, .promo, .btn { display: none !important; }
+  .site-header, .site-nav, .site-footer, .breadcrumbs, .promo, .book-promo, .btn { display: none !important; }
   body { background: #fff; }
 }
